@@ -1,10 +1,18 @@
-package Easy;
-public class PalindromeNumber {
+package TwoPointers;
+
+public class LC9_PalindromeNumber {
     public static void main(String[] args) {
         int x = 121;
+        Solution9 sol = new Solution9();
+        System.out.println(sol.isPalindrome(x));
+    }
+}
+
+class Solution9 {
+    public boolean isPalindrome(int x) {
         String originStr = new String();
         String reverseStr = new String();
-        // boolean ans = false;
+        boolean ans = false;
         // int轉String
         originStr = Integer.toString(x);
         // String反轉
@@ -17,16 +25,14 @@ public class PalindromeNumber {
 
         for (int i = 0; i < originStr.length(); i++) {
             if (originStr.charAt(i) != reverseStr.charAt(i)) {
-                // System.out.println("false");
-                // ans = false;
+                ans = false;
                 break;
             }
             // 檢查到最後一個
             if (i == originStr.length() - 1) {
-                // System.out.println("true");
-                // ans = true;
+                ans = true;
             }
         }
-        // return ans;
+        return ans;
     }
 }

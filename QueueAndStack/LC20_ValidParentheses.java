@@ -1,28 +1,28 @@
-package Easy;
+package QueueAndStack;
 
 import java.util.Stack;
 
-public class ValidParenthese {
+public class LC20_ValidParentheses {
     public static void main(String[] args) {
         String testBrackets = "()]";
-
-        if (Validator(testBrackets)) {
+        Solution20 sol = new Solution20();
+        if (sol.isValid(testBrackets)) {
             System.out.println("true");
         } else {
             System.out.println("false");
         }
     }
+}
 
-    public static boolean Validator(String testBrackets) {
+class Solution20 {
+    public boolean isValid(String s) {
         // 條件:
         // 1. 左括號推入stack，遇到右括號則pop top檢查是不是一對
         // 2. stack要為空才行
 
         Stack<Character> stack = new Stack<>();
 
-        // for(char ch : testBrackets.toCharArray())
-        for (int i = 0; i < testBrackets.length(); i++) {
-            char ch = testBrackets.charAt(i);
+        for (char ch : s.toCharArray()) {
             if (ch == '(' || ch == '[' || ch == '{') {
                 stack.push(ch);
             }
@@ -39,13 +39,6 @@ public class ValidParenthese {
             }
         }
 
-        /*
-         * if (stack.isEmpty()) {
-         * return true;
-         * } else {
-         * return false;
-         * }
-         */
         return stack.isEmpty();
     }
 }

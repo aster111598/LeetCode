@@ -1,6 +1,7 @@
-package Medium;
+package QueueAndStack;
 
 /*  
+Q.155
 題目: 建立一個stack包含push、pop、getTop、getMin等操作
 思路: 主要stack和輔助stack紀錄最小值*/
 
@@ -15,11 +16,7 @@ package Medium;
 
 import java.util.ArrayList;
 
-public class MinStack {
-
-    private ArrayList<Integer> stack;
-    private ArrayList<Integer> minStack;
-
+public class LC155_MinStack {
     public static void main(String[] args) {
         MinStack minStack = new MinStack();
         // 測試 push
@@ -41,6 +38,12 @@ public class MinStack {
         // 測試 top
         System.out.println("Top: " + minStack.top()); // 預期 5
     }
+
+}
+
+class MinStack {
+    private ArrayList<Integer> stack;
+    private ArrayList<Integer> minStack;
 
     public MinStack() {
         stack = new ArrayList<>();

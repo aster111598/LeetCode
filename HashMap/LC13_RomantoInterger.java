@@ -1,11 +1,22 @@
-package Easy;
+package HashMap;
 
-public class RomantoInterger {
+public class LC13_RomantoInterger {
     public static void main(String[] args) {
         /* I=1, V=5, X=10, L=50, C=100, D=500, M=1000 */
         /* IV=4, IX=9, XL=40, XC=90, CD=400, CM=900 */
         /* V=5, L=50, D=500, M=1000 */
         String s = "III";
+        Solution13 sol = new Solution13();
+        System.out.println(sol.romanToInt(s));
+    }
+}
+
+class Solution13 {
+    public int romanToInt(String s) {
+        /* I=1, V=5, X=10, L=50, C=100, D=500, M=1000 */
+        /* IV=4, IX=9, XL=40, XC=90, CD=400, CM=900 */
+        /* V=5, L=50, D=500, M=1000 */
+        // String s = "III";
         int ans = 0;
         for (int i = 0; i < s.length();) {
             String tempString = "";
@@ -107,6 +118,6 @@ public class RomantoInterger {
             }
 
         }
-        System.out.println(ans);
+        return ans;
     }
 }
