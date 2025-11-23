@@ -5,12 +5,12 @@ public class LC125_ValidPalindrome {
         String s = new String();
         Solution125 sol = new Solution125();
 
-        System.out.println(sol.isPalindromeTwoPointers(s));
+        System.out.println(sol.isPalindrome(s));
     }
 }
 
 class Solution125 {
-    public boolean isPalindromeTwoPointers(String s) {
+    public boolean isPalindrome(String s) {
         int leftP = 0, rightP = s.length() - 1;
         // 如果 left 和 right 相等且沒結束（奇數情況），left > right 代表偶數情況也結束
 

@@ -14,6 +14,7 @@ public class LC232_ImplementQueueUsingStacks_Easy {
 }
 
 class MyQueue {
+
     private Stack<Integer> inStack;
     private Stack<Integer> outStack;
 
@@ -37,7 +38,7 @@ class MyQueue {
                 outStack.push(inStack.pop());
             }
         }
-        return outStack.pop();
+        return outStack.peek();
     }
 
     public boolean empty() {
